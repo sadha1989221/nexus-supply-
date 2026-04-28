@@ -1,0 +1,8 @@
+cd "d:\downloads\supply-chain-nexusflow (1)\supply-chain-app\backend"
+python main.py
+
+
+
+cd "d:\downloads\supply-chain-nexusflow (1)\supply-chain-app\backend"
+python main.py
+

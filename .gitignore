@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+build/
+dist/
+*.log
+nexusflow_backup.zip
+nexusflow_backup_py.zip
+zip_project.py
+test_ai.py
+list_models.py

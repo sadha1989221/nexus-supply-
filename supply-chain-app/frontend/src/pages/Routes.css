@@ -1,0 +1,87 @@
+.routes-page { display:flex; flex-direction:column; gap:24px; }
+
+.routes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+}
+
+.route-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all 0.3s;
+}
+
+.route-card.clickable {
+  cursor: pointer;
+}
+
+.route-card.clickable:hover {
+  background: var(--bg-hover);
+  border-color: var(--accent-cyan);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 210, 255, 0.15);
+}
+.route-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent-cyan), transparent);
+  opacity: 0;
+  transition: opacity .25s;
+}
+.route-card:hover {
+  border-color: rgba(0,210,255,0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 20px rgba(0,210,255,0.08);
+}
+.route-card:hover::before { opacity: 1; }
+
+.route-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.route-mode-icon { font-size: 1.9rem; }
+.route-id { font-size: .72rem; color: var(--text-muted); font-family: var(--font-mono); }
+
+.route-path {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.rp-city  { font-size: .95rem; font-weight: 700; color: var(--text-primary); }
+.rp-arrow { color: var(--accent-cyan); font-size: .8rem; flex:1; text-align:center; letter-spacing:.1em; opacity: .7; }
+
+.route-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.meta-item { display:flex; flex-direction:column; gap:3px; }
+.meta-label { font-size:.64rem; color:var(--text-muted); text-transform:uppercase; letter-spacing:.08em; font-weight: 600; }
+.meta-value { font-size:.84rem; color:var(--text-primary); font-weight:600; }
+
+.route-footer { border-top: 1px solid rgba(0,210,255,0.08); padding-top: 12px; }
+.dis-indicator { font-size:.78rem; font-weight: 600; }
+.dis-indicator.has-dis { color: var(--accent-amber); }
+.dis-indicator.clear   { color: var(--accent-green); }
+
+/* Page header style for Routes */
+.routes-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.routes-page-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+.routes-page-sub { color: var(--text-secondary); font-size: .86rem; margin-top: 5px; }
